@@ -1,0 +1,4 @@
+Drop your project screenshots in this folder, e.g.
+  clinic-1.png, clinic-2.png, rfid-1.png ...
+then list them in the `projects` array in src/App.tsx:
+  images: [`${BASE}projects/clinic-1.png`, `${BASE}projects/clinic-2.png`]
